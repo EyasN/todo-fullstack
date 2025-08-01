@@ -1,52 +1,36 @@
 # 📝 Fullstack ToDo App
 
-Dies ist eine einfache Fullstack ToDo-Anwendung, bei der du Aufgaben hinzufügen, als erledigt markieren und löschen kannst. Das Projekt wurde als Lernprojekt aufgebaut und verwendet moderne Webtechnologien wie React, Node.js, Express und MongoDB.
+This is a simple Fullstack ToDo application where you can add tasks, mark them as completed, and delete them. The project was built as a learning exercise using modern web technologies such as React, Node.js, Express, and MongoDB.
 
 ---
 
 ## 🚀 Features
 
-- ✅ Aufgaben hinzufügen
-- ✅ Aufgaben als erledigt markieren
-- ✅ Aufgaben löschen
-- ✅ Bootstrap für einfaches und responsives Design
+- ✅ Add tasks  
+- ✅ Mark tasks as completed  
+- ✅ Delete tasks  
 
 ---
 
-## 🛠️ Technologien
+## 🛠️ Technologies Used
 
 ### Frontend
-- [React](https://reactjs.org/) – UI-Framework
-- [Axios](https://axios-http.com/) – HTTP-Client für API-Anfragen
-
+- **React** – UI framework  
+- **Axios** – HTTP client for API requests  
 
 ### Backend
-- [Node.js](https://nodejs.org/)
-- [Express](https://expressjs.com/) – Web-Server
-- [MongoDB](https://www.mongodb.com/) – Datenbank
-- [Mongoose](https://mongoosejs.com/) – ODM für MongoDB
-
+- **Node.js**  
+- **Express** – Web server  
+- **MongoDB** – Database  
+- **Mongoose** – ODM for MongoDB  
 
 ---
 
-## ▶️ Lokale Entwicklung
+## ▶️ Run Locally
 
-1. **MongoDB** z. B. mit [MongoDB Atlas](https://www.mongodb.com/cloud/atlas) einrichten  
-2. `.env` im `server/`-Ordner erstellen:
+1. Set up a MongoDB database (e.g., using [MongoDB Atlas](https://www.mongodb.com/cloud/atlas))
+
+2. Create a `.env` file in the `server/` directory:
 
 ```env
-MONGO_URI=<deine MongoDB-Verbindungszeichenfolge>
-
-3. Backend starten:
-    cd server
-    npm install
-    npm run dev
-
-4. Frontend starten
-    cd ../client
-    npm install
-    npm run dev
-
-
-
-
+MONGO_URI=your_mongodb_connection_string
